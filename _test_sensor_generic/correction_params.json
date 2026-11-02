@@ -9,32 +9,32 @@
       "band_name": "blue",
       "wavelength_um": 0.48,
       "esun": 1970.0,
-      "dn_dark": 4302.02931640625,
-      "rho_dark": 0.07921845724887941
+      "dn_dark": 4302.029296875,
+      "rho_dark": 0.07921845688922695
     },
     {
       "band_index": 1,
       "band_name": "green",
       "wavelength_um": 0.56,
       "esun": 1842.0,
-      "dn_dark": 4028.0515795898436,
-      "rho_dark": 0.07932765900285227
+      "dn_dark": 4028.0517578125,
+      "rho_dark": 0.07932766251273436
     },
     {
       "band_index": 2,
       "band_name": "red",
       "wavelength_um": 0.66,
       "esun": 1547.0,
-      "dn_dark": 1974.089686279297,
-      "rho_dark": 0.046290919430054485
+      "dn_dark": 1974.08984375,
+      "rho_dark": 0.046290923122624124
     },
     {
       "band_index": 3,
       "band_name": "nir",
       "wavelength_um": 0.86,
       "esun": 951.0,
-      "dn_dark": 455.9716857910156,
-      "rho_dark": 0.017393084201820157
+      "dn_dark": 455.97174072265625,
+      "rho_dark": 0.01739308629719292
     }
   ]
 }

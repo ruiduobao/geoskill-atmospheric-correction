@@ -2,8 +2,8 @@
   "skill": "atmospheric-correction",
   "skill_version": "1.0.0",
   "command": "atmospheric-correction --bbox 116 39 117 40 --synthetic --sensor landsat8 --quiet --output-dir ./_test_sensor_landsat8",
-  "started_at": "2026-08-03T13:38:39.175529Z",
-  "finished_at": "2026-08-03T13:38:41.829699Z",
+  "started_at": "2026-11-02T14:51:56.916129Z",
+  "finished_at": "2026-11-02T14:51:57.079293Z",
   "exit_code": 0,
   "inputs": {
     "input": null,
@@ -15,7 +15,7 @@
   "datasets": [],
   "outputs": [
     {
-      "path": "./_test_sensor_landsat8\\surface_reflectance.tif",
+      "path": "./_test_sensor_landsat8/surface_reflectance.tif",
       "kind": "raster",
       "size_bytes": null,
       "crs_epsg": 4326,
@@ -32,7 +32,7 @@
       "row_count": null
     },
     {
-      "path": "./_test_sensor_landsat8\\correction_params.json",
+      "path": "./_test_sensor_landsat8/correction_params.json",
       "kind": "json",
       "size_bytes": null,
       "crs_epsg": null,
@@ -50,14 +50,14 @@
     "sensor": "landsat8",
     "n_bands": 6,
     "mean_reflectance_per_band": [
-      0.04618356376886368,
-      0.061066702008247375,
-      0.08098854124546051,
+      0.046183548867702484,
+      0.06106669083237648,
+      0.08098853379487991,
       0.16203412413597107,
-      0.3143412172794342,
-      0.22146688401699066
+      0.3143412470817566,
+      0.22146691381931305
     ],
-    "overall_mean_reflectance": 0.14768017828464508,
+    "overall_mean_reflectance": 0.1476801633834839,
     "synthetic_truth_mean_per_band": {
       "band_0": 0.06638312339782715,
       "band_1": 0.10427786409854889,
@@ -68,7 +68,7 @@
     }
   },
   "software": {
-    "python": "3.9.21",
+    "python": "3.12.3",
     "skill": "atmospheric-correction"
   },
   "error": null

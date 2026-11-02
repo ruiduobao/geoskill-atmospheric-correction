@@ -2,8 +2,8 @@
   "skill": "atmospheric-correction",
   "skill_version": "1.0.0",
   "command": "atmospheric-correction --bbox 116 39 117 40 --synthetic --sensor generic --quiet --output-dir ./_test_sensor_generic",
-  "started_at": "2026-08-03T13:38:44.336363Z",
-  "finished_at": "2026-08-03T13:38:45.953303Z",
+  "started_at": "2026-11-02T14:51:57.801471Z",
+  "finished_at": "2026-11-02T14:51:57.958548Z",
   "exit_code": 0,
   "inputs": {
     "input": null,
@@ -15,7 +15,7 @@
   "datasets": [],
   "outputs": [
     {
-      "path": "./_test_sensor_generic\\surface_reflectance.tif",
+      "path": "./_test_sensor_generic/surface_reflectance.tif",
       "kind": "raster",
       "size_bytes": null,
       "crs_epsg": 4326,
@@ -32,7 +32,7 @@
       "row_count": null
     },
     {
-      "path": "./_test_sensor_generic\\correction_params.json",
+      "path": "./_test_sensor_generic/correction_params.json",
       "kind": "json",
       "size_bytes": null,
       "crs_epsg": null,
@@ -50,8 +50,8 @@
     "sensor": "generic",
     "n_bands": 4,
     "mean_reflectance_per_band": [
-      0.04618353769183159,
-      0.06106669828295708,
+      0.04618354141712189,
+      0.06106668710708618,
       0.08098852634429932,
       0.16203412413597107
     ],
@@ -64,7 +64,7 @@
     }
   },
   "software": {
-    "python": "3.9.21",
+    "python": "3.12.3",
     "skill": "atmospheric-correction"
   },
   "error": null

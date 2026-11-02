@@ -2,8 +2,8 @@
   "skill": "atmospheric-correction",
   "skill_version": "1.0.0",
   "command": "atmospheric-correction --bbox 116 39 117 40 --synthetic --sensor sentinel2 --quiet --output-dir ./_test_sensor_sentinel2",
-  "started_at": "2026-08-03T13:38:41.997657Z",
-  "finished_at": "2026-08-03T13:38:43.865689Z",
+  "started_at": "2026-11-02T14:51:57.313020Z",
+  "finished_at": "2026-11-02T14:51:57.533224Z",
   "exit_code": 0,
   "inputs": {
     "input": null,
@@ -15,7 +15,7 @@
   "datasets": [],
   "outputs": [
     {
-      "path": "./_test_sensor_sentinel2\\surface_reflectance.tif",
+      "path": "./_test_sensor_sentinel2/surface_reflectance.tif",
       "kind": "raster",
       "size_bytes": null,
       "crs_epsg": 4326,
@@ -32,7 +32,7 @@
       "row_count": null
     },
     {
-      "path": "./_test_sensor_sentinel2\\correction_params.json",
+      "path": "./_test_sensor_sentinel2/correction_params.json",
       "kind": "json",
       "size_bytes": null,
       "crs_epsg": null,
@@ -51,13 +51,13 @@
     "n_bands": 6,
     "mean_reflectance_per_band": [
       0.04618354141712189,
-      0.06106668710708618,
+      0.06106669083237648,
       0.08098852634429932,
       0.16203412413597107,
       0.3143412470817566,
       0.2214668095111847
     ],
-    "overall_mean_reflectance": 0.1476801484823227,
+    "overall_mean_reflectance": 0.1476801633834839,
     "synthetic_truth_mean_per_band": {
       "band_0": 0.06638312339782715,
       "band_1": 0.10427786409854889,
@@ -68,7 +68,7 @@
     }
   },
   "software": {
-    "python": "3.9.21",
+    "python": "3.12.3",
     "skill": "atmospheric-correction"
   },
   "error": null
